@@ -1,0 +1,1 @@
+import{cn as u,c2 as i,a as b}from"./main-bright-bottles-move.js";function l(t,s){const{tab:o}=u(),n=i(),c=s[0],e=s.find(a=>a===o)??c,r=b.useCallback(a=>{n(a===c?t:`${t}/${a}`)},[t,c,n]);return{activeTab:e,setActiveTab:r}}export{l as u};

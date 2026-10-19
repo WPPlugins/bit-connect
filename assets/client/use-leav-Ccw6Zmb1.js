@@ -1,1 +1,0 @@
-import{z as n,r as s,J as r,m as o,n as u}from"./main-five-months-remain.js";function i(e,a){const t=n();s.useEffect(()=>{e&&(r.IS_LOGGED_IN?t(a,{replace:!0}):window.location.replace(o(u(a))))},[e,t,a])}export{i as u};
