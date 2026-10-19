@@ -1,0 +1,1 @@
+import{cl as u,c2 as i,a as l}from"./main-full-oranges-draw.js";function f(t,s){const{tab:n}=u(),o=i(),c=s[0],e=s.find(a=>a===n)??c,r=l.useCallback(a=>{o(a===c?t:`${t}/${a}`)},[t,c,o]);return{activeTab:e,setActiveTab:r}}export{f as u};

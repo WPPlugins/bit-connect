@@ -370,6 +370,7 @@ class ComposerStaticInit457298234f0e87e84b709a48c42d8974
         'BitApps\\BitConnect\\Services\\PermissionService' => __DIR__ . '/../..' . '/backend/app/Services/PermissionService.php',
         'BitApps\\BitConnect\\Services\\PortalAccess' => __DIR__ . '/../..' . '/backend/app/Services/PortalAccess.php',
         'BitApps\\BitConnect\\Services\\PortalLocation' => __DIR__ . '/../..' . '/backend/app/Services/PortalLocation.php',
+        'BitApps\\BitConnect\\Services\\PortalPreload' => __DIR__ . '/../..' . '/backend/app/Services/PortalPreload.php',
         'BitApps\\BitConnect\\Services\\PortalTaxonomies' => __DIR__ . '/../..' . '/backend/app/Services/PortalTaxonomies.php',
         'BitApps\\BitConnect\\Services\\PostingLimits' => __DIR__ . '/../..' . '/backend/app/Services/PostingLimits.php',
         'BitApps\\BitConnect\\Services\\ProfileSlugService' => __DIR__ . '/../..' . '/backend/app/Services/ProfileSlugService.php',

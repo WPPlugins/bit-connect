@@ -3,7 +3,7 @@
         'name' => 'bitapps/bit-connect',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'a2e34a26109cef7f86d5994fa4255b6e91a53a04',
+        'reference' => '09ce9d8c10f405588baaf0dd02f27caefdfcc12d',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'bitapps/bit-connect' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'a2e34a26109cef7f86d5994fa4255b6e91a53a04',
+            'reference' => '09ce9d8c10f405588baaf0dd02f27caefdfcc12d',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

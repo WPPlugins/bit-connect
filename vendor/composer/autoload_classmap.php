@@ -327,6 +327,7 @@ return array(
     'BitApps\\BitConnect\\Services\\PermissionService' => $baseDir . '/backend/app/Services/PermissionService.php',
     'BitApps\\BitConnect\\Services\\PortalAccess' => $baseDir . '/backend/app/Services/PortalAccess.php',
     'BitApps\\BitConnect\\Services\\PortalLocation' => $baseDir . '/backend/app/Services/PortalLocation.php',
+    'BitApps\\BitConnect\\Services\\PortalPreload' => $baseDir . '/backend/app/Services/PortalPreload.php',
     'BitApps\\BitConnect\\Services\\PortalTaxonomies' => $baseDir . '/backend/app/Services/PortalTaxonomies.php',
     'BitApps\\BitConnect\\Services\\PostingLimits' => $baseDir . '/backend/app/Services/PostingLimits.php',
     'BitApps\\BitConnect\\Services\\ProfileSlugService' => $baseDir . '/backend/app/Services/ProfileSlugService.php',
