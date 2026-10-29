@@ -91,6 +91,7 @@ class ComposerStaticInit457298234f0e87e84b709a48c42d8974
         'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Detection\\UserAgent' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Http/Detection/UserAgent.php',
         'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\IpTool' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Http/IpTool.php',
         'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\RequestType' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Http/RequestType.php',
+        'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Request\\InteractsWithHeaders' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Http/Request/InteractsWithHeaders.php',
         'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Request\\Request' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Http/Request/Request.php',
         'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Request\\Validator\\RuleInterface' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Http/Request/Validator/RuleInterface.php',
         'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Response' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Http/Response.php',

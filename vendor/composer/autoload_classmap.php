@@ -48,6 +48,7 @@ return array(
     'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Detection\\UserAgent' => $vendorDir . '/bitapps/wp-kit/src/Http/Detection/UserAgent.php',
     'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\IpTool' => $vendorDir . '/bitapps/wp-kit/src/Http/IpTool.php',
     'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\RequestType' => $vendorDir . '/bitapps/wp-kit/src/Http/RequestType.php',
+    'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Request\\InteractsWithHeaders' => $vendorDir . '/bitapps/wp-kit/src/Http/Request/InteractsWithHeaders.php',
     'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Request\\Request' => $vendorDir . '/bitapps/wp-kit/src/Http/Request/Request.php',
     'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Request\\Validator\\RuleInterface' => $vendorDir . '/bitapps/wp-kit/src/Http/Request/Validator/RuleInterface.php',
     'BitApps\\BitConnect\\Deps\\BitApps\\WPKit\\Http\\Response' => $vendorDir . '/bitapps/wp-kit/src/Http/Response.php',
