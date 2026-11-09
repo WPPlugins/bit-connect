@@ -15,6 +15,9 @@ use BitApps\BitConnect\Enum\PostTypes;
 use BitApps\BitConnect\Enum\Taxonomies;
 use BitApps\BitConnect\Model\Follow;
 use BitApps\BitConnect\Model\Vote;
+use BitApps\BitConnect\Services\Events\EventPayload;
+use BitApps\BitConnect\Services\Events\Events;
+use BitApps\BitConnect\Services\Events\TopicPublication;
 use WP_Post;
 use WP_Query;
 use WP_Term;
@@ -437,7 +440,15 @@ class TopicService
             ),
         ];
 
-        $postId = wp_insert_post($postData);
+        // The insert's own status transition would announce a topic with no
+        // terms yet; markCreated() below announces it once they are set.
+        TopicPublication::creating(true);
+
+        try {
+            $postId = wp_insert_post($postData);
+        } finally {
+            TopicPublication::creating(false);
+        }
 
         // 0 is how wp_insert_post() reports a failed database write.
         if (is_wp_error($postId) || !$postId) {
@@ -483,6 +494,10 @@ class TopicService
         UploadClaims::claim($linked);
 
         $post = get_post($postId);
+
+        if ($post instanceof WP_Post) {
+            TopicPublication::markCreated($post);
+        }
 
         return $this->prepareTopicData($post, false);
     }
@@ -657,10 +672,18 @@ class TopicService
         // uploads go to the daily cleanup instead of staying behind forever.
         $media = array_keys(get_attached_media('', $id));
 
+        // Read before the delete: afterwards the post cannot describe itself.
+        $announced = TopicPublication::isAnnounced($post);
+        $snapshot = $announced ? EventPayload::topic($post) : [];
+
         $result = wp_delete_post($id, true);
 
         if ($result instanceof WP_Post) {
             UploadClaims::release($media);
+
+            if ($announced) {
+                Events::topicDeleted($snapshot, (int) $post->post_author);
+            }
         }
 
         return $result instanceof WP_Post;
