@@ -1,1 +1,0 @@
-import{b as e}from"./main-silly-paths-grin.js";import{A as r}from"./index-DdMx_Zv3.js";function n(){return e("div",{children:e(r,{message:"No internet! Please check your network connection.",showIcon:!0,type:"error"})})}export{n as default};

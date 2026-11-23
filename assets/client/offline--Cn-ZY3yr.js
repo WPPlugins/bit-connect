@@ -1,0 +1,1 @@
+import{b as e}from"./main-khaki-lemons-repair.js";import{A as r}from"./index-DqmGBexE.js";function n(){return e("div",{children:e(r,{message:"No internet! Please check your network connection.",showIcon:!0,type:"error"})})}export{n as default};
