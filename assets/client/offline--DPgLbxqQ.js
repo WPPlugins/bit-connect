@@ -1,0 +1,1 @@
+import{b as e}from"./main-pink-lights-heal.js";import{A as r}from"./index-CaptgCsT.js";function n(){return e("div",{children:e(r,{message:"No internet! Please check your network connection.",showIcon:!0,type:"error"})})}export{n as default};
